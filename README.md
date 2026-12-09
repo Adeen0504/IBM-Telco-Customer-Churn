@@ -121,3 +121,5 @@ I used AI assistants (ChatGPT and Claude) as a learning and communication tool, 
 - **Wording and format:** to check the wording and format of the insights and recommendations so that they read clearly for a manager or business stakeholder. The ideas come from the results in the notebook.
 
 Because the questions were drafted in conversation, some did not match what my code calculates, so I reworded them to match the code. Claude also helped review the notebook against my notes and prepare this README and the HTML export.
+
+
